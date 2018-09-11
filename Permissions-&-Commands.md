@@ -61,6 +61,18 @@
 | /teamchat [Message]                     	| facility.command.teamchat                                      	|
 | /tempban (Player) (Duration) (Reason)   	| facility.commands.tempban                                      	|
 | /tempmute (Player) (Duration) (Reason)  	| facility.commands.tempmute                                     	|
-| /time <day/night> or /day or /night     	| facility.command.time                                          	|
-|                                         	|                                                                	|
-|                                         	|                                                                	|
+| /time (day/night) or /day or /night     	| facility.command.time                                          	|
+| /tp (Player) [Player]                   	| facility.command.tp                                            	|
+| /tphere (Player)                        	| facility.command.tphere                                        	|
+| /tploc (x) (y) (z) [Player]             	| facility.command.tploc                                         	|
+| /tpa (Player)                           	| facility.command.tpa                                           	|
+| /tpaccept (Player)                      	| facility.command.tpaccept                                      	|
+| /tpahere (Player)                       	| facility.command.tpahere                                       	|
+| /tpdeny (Player)                        	| facility.command.tpdeny                                        	|
+| /unban (Player)                         	| facility.commands.unban                                        	|
+| /unmute (Player)                        	| facility.commands.unmute                                       	|
+| /vanish [Player]                        	| facility.command.vanish, facility.command.vanish.other         	|
+| /warp (Warp) [Player]                   	| facility.command.warp, facility.command.warp.other             	|
+| /warplist                               	| facility.command.warplist                                      	|
+| /weather                                	| facility.command.weather                                       	|
+| /workbench                              	| facility.command.workbench                                     	|
