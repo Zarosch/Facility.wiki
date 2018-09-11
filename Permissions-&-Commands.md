@@ -36,8 +36,8 @@
 | /money set <Player> <Balance> | facility.command.money.set                                     |
 | /money give <Player> <Amount> | facility.command.money.give                                    |
 | /money take <Player> <Amount> | facility.command.money.take                                    |
-| /money giveall <Amount>       | facility.command.money.giveall                                 |
-| /money takeall <Amount>       | facility.command.money.takeall                                 |
+| /money giveall (Amount)       | facility.command.money.giveall                                 |
+| /money takeall (Amount)       | facility.command.money.takeall                                 |
 | /more                         | facility.command.more                                          |
 | /motd                         | facility.command.motd                                          |
 |                               |                                                                |
