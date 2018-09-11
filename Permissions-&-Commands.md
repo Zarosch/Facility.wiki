@@ -1,9 +1,11 @@
-| Description           | Permission                 |
-|-----------------------|----------------------------|
-| Colored Signs         | facility.color.signs       |
-| Colored Chat Messages | facility.color.chat        |
-| Join if server full   | facility.bypass.fullserver |
-| Ignore Globalmute     | facility.bypass.globalmute |
+| Description           	| Permission                    	|
+|-----------------------	|-------------------------------	|
+| Colored signs         	| facility.color.signs          	|
+| Colored chat messages 	| facility.color.chat           	|
+| Join if server full   	| facility.bypass.fullserver    	|
+| Ignore globalmute     	| facility.bypass.globalmute    	|
+| Ignore teleport delay 	| facility.bypass.teleportdelay 	|
+| Ignore punishments    	| facility.bypass.punishments   	|
 
 | Command                                 	| Permission                                                     	|
 |-----------------------------------------	|----------------------------------------------------------------	|
