@@ -28,7 +28,7 @@
 | /homelist                     | facility.command.homelist                                      |
 | /jump                         | facility.command.jump                                          |
 | /kick (Player) [Reason]       | facility.commands.kick                                         |
-| /kill [Player]                | facility.command.kill facility.command.kill.other              |
+| /kill [Player]                | facility.command.kill,   facility.command.kill.other           |
 | /level                        | facility.command.level                                         |
 | /money [Player]               | facility.command.money, facility.command.money.other           |
 | /money pay (Player) (Amount)  | facility.command.money.pay                                     |
