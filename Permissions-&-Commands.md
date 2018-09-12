@@ -45,7 +45,8 @@
 | /msg (Player) (Message)                 	| facility.command.msg                                           	|
 | /mute (Player) (Reason)                 	| facility.commands.mute                                         	|
 | /openinv (Player)                       	| facility.command.openinv                                       	|
-| /ping [Player]                          	| facility.command.ping facility.command.ping.other              	|
+| /pay (Player) (Amount)                      	| facility.command.ping facility.command.ping.other              	|
+| /ping [Player]                          	| facility.command.money.pay                                           	|
 | /playtime [Player]                      	| facility.command.playtime facility.command.playtime.other      	|
 | /reply [Message]                        	| facility.command.msg                                           	|
 | /rocket [Player]                        	| facility.command.rocket facility.command.rocket.other          	|
