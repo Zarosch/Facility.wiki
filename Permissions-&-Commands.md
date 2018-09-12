@@ -60,6 +60,14 @@
 | /spawnmob (EntityType)                  	| facility.command.spawnmob                                      	|
 | /speed (Speed)                          	| facility.command.speed, facility.command.speed.other           	|
 | /sudo (Player) (Command/c:Chat Message) 	| facility.command.sudo                                          	|
+| /token [Player]                         	| facility.command.token, facility.command.token.other           	|
+| /token pay (Player) (Amount)            	| facility.command.token.pay                                     	|
+| /token top                              	| facility.command.token.top                                     	|
+| /token set (Player) (Balance)           	| facility.command.token.set                                     	|
+| /token give (Player) (Amount)           	| facility.command.token.give                                    	|
+| /token take (Player) (Amount)           	| facility.command.token.take                                    	|
+| /token giveall (Amount)                 	| facility.command.token.giveall                                 	|
+| /token takeall (Amount)                 	| facility.command.token.takeall  
 | /teamchat [Message]                     	| facility.command.teamchat                                      	|
 | /tempban (Player) (Duration) (Reason)   	| facility.commands.tempban                                      	|
 | /tempmute (Player) (Duration) (Reason)  	| facility.commands.tempmute                                     	|
