@@ -31,6 +31,9 @@
 | /jump                                   	| facility.command.jump                                          	|
 | /kick (Player) [Reason]                 	| facility.commands.kick                                         	|
 | /kill [Player]                          	| facility.command.kill, facility.command.kill.other             	|
+| /kit <Kit> [Player]                           | facility.command.kit, facility.command.kit.other                      |
+| /createkit <Kit>                              | facility.command.createkit                                            |
+| /deletekit <Kit>                              | facility.command.deletekit                                            |
 | /level                                  	| facility.command.level                                         	|
 | /money [Player]                         	| facility.command.money, facility.command.money.other           	|
 | /money pay (Player) (Amount)            	| facility.command.money.pay                                     	|
