@@ -10,6 +10,7 @@
 | Command                                 	| Permission                                                     	|
 |-----------------------------------------	|----------------------------------------------------------------	|
 | /ban (Player) (Reason)                  	| facility.commands.ban                                          	|
+| /boat                                   	| facility.commands.boat                                         	|
 | /blockphysics                           	| facility.command.blockphysics                                  	|
 | /broadcast (Message)                    	| facility.command.broadcast                                     	|
 | /clearchat                              	| facility.command.clearchat                                     	|
@@ -31,9 +32,9 @@
 | /jump                                   	| facility.command.jump                                          	|
 | /kick (Player) [Reason]                 	| facility.commands.kick                                         	|
 | /kill [Player]                          	| facility.command.kill, facility.command.kill.other             	|
-| /kit <Kit> [Player]                           | facility.command.kit, facility.command.kit.other                      |
-| /createkit <Kit>                              | facility.command.createkit                                            |
-| /deletekit <Kit>                              | facility.command.deletekit                                            |
+| /kit <Kit> [Player]                     	| facility.command.kit, facility.command.kit.other               	|
+| /createkit <Kit>                        	| facility.command.createkit                                     	|
+| /deletekit <Kit>                        	| facility.command.deletekit                                     	|
 | /level                                  	| facility.command.level                                         	|
 | /money [Player]                         	| facility.command.money, facility.command.money.other           	|
 | /money pay (Player) (Amount)            	| facility.command.money.pay                                     	|
@@ -48,8 +49,8 @@
 | /msg (Player) (Message)                 	| facility.command.msg                                           	|
 | /mute (Player) (Reason)                 	| facility.commands.mute                                         	|
 | /openinv (Player)                       	| facility.command.openinv                                       	|
-| /pay (Player) (Amount)                      	| facility.command.money.pay                                    	|
-| /ping [Player]                          	| facility.command.ping facility.command.ping.other                     |
+| /pay (Player) (Amount)                  	| facility.command.money.pay                                     	|
+| /ping [Player]                          	| facility.command.ping facility.command.ping.other              	|
 | /playtime [Player]                      	| facility.command.playtime facility.command.playtime.other      	|
 | /reply [Message]                        	| facility.command.msg                                           	|
 | /rocket [Player]                        	| facility.command.rocket facility.command.rocket.other          	|
@@ -64,6 +65,7 @@
 | /spawnmob (EntityType)                  	| facility.command.spawnmob                                      	|
 | /speed (Speed)                          	| facility.command.speed, facility.command.speed.other           	|
 | /sudo (Player) (Command/c:Chat Message) 	| facility.command.sudo                                          	|
+| /trash                                  	| facility.command.trash                                         	|
 | /token [Player]                         	| facility.command.token, facility.command.token.other           	|
 | /token pay (Player) (Amount)            	| facility.command.token.pay                                     	|
 | /token top                              	| facility.command.token.top                                     	|
@@ -71,7 +73,7 @@
 | /token give (Player) (Amount)           	| facility.command.token.give                                    	|
 | /token take (Player) (Amount)           	| facility.command.token.take                                    	|
 | /token giveall (Amount)                 	| facility.command.token.giveall                                 	|
-| /token takeall (Amount)                 	| facility.command.token.takeall  
+| /token takeall (Amount)                 	| facility.command.token.takeall                                 	|
 | /teamchat [Message]                     	| facility.command.teamchat                                      	|
 | /tempban (Player) (Duration) (Reason)   	| facility.commands.tempban                                      	|
 | /tempmute (Player) (Duration) (Reason)  	| facility.commands.tempmute                                     	|
