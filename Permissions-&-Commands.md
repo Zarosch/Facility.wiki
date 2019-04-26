@@ -30,7 +30,7 @@
 | /home [Home]                            	| facility.command.home                                          	|
 | /homelist                               	| facility.command.homelist                                      	|
 | /jump                                   	| facility.command.jump                                          	|
-| /kick (Player) [Reason]                 	| facility.commands.kick                                         	|
+| /kick (Player) [Reason]                 	| facility.command.kick                                         	|
 | /kill [Player]                          	| facility.command.kill, facility.command.kill.other             	|
 | /kit <Kit> [Player]                     	| facility.command.kit, facility.command.kit.other               	|
 | /createkit <Kit>                        	| facility.command.createkit                                     	|
@@ -75,8 +75,8 @@
 | /token giveall (Amount)                 	| facility.command.token.giveall                                 	|
 | /token takeall (Amount)                 	| facility.command.token.takeall                                 	|
 | /teamchat [Message]                     	| facility.command.teamchat                                      	|
-| /tempban (Player) (Duration) (Reason)   	| facility.commands.tempban                                      	|
-| /tempmute (Player) (Duration) (Reason)  	| facility.commands.tempmute                                     	|
+| /tempban (Player) (Duration) (Reason)   	| facility.command.tempban                                      	|
+| /tempmute (Player) (Duration) (Reason)  	| facility.command.tempmute                                     	|
 | /time (day/night) or /day or /night     	| facility.command.time                                          	|
 | /tp (Player) [Player]                   	| facility.command.tp                                            	|
 | /tphere (Player)                        	| facility.command.tphere                                        	|
@@ -85,8 +85,8 @@
 | /tpaccept (Player)                      	| facility.command.tpaccept                                      	|
 | /tpahere (Player)                       	| facility.command.tpahere                                       	|
 | /tpdeny (Player)                        	| facility.command.tpdeny                                        	|
-| /unban (Player)                         	| facility.commands.unban                                        	|
-| /unmute (Player)                        	| facility.commands.unmute                                       	|
+| /unban (Player)                         	| facility.command.unban                                        	|
+| /unmute (Player)                        	| facility.command.unmute                                       	|
 | /vanish [Player]                        	| facility.command.vanish, facility.command.vanish.other         	|
 | /warp (Warp) [Player]                   	| facility.command.warp, facility.command.warp.other             	|
 | /warplist                               	| facility.command.warplist                                      	|
