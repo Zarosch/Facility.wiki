@@ -30,6 +30,7 @@
 | /home [Home]                            	| facility.command.home                                          	|
 | /home [Home] [Player]                         | facility.command.home.other                                           |
 | /homelist                               	| facility.command.homelist                                      	|
+| /homelist [Player]                            | facility.command.homelist.other                                       |
 | /jump                                   	| facility.command.jump                                          	|
 | /kick (Player) [Reason]                 	| facility.command.kick                                         	|
 | /kill [Player]                          	| facility.command.kill, facility.command.kill.other             	|
