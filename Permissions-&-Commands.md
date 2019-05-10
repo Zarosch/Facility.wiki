@@ -28,6 +28,7 @@
 | /godmode [Player]                       	| facility.command.godmode, facility.command.godmode.other       	|
 | /heal [Player]                          	| facility.command.heal, facility.command.heal.other             	|
 | /home [Home]                            	| facility.command.home                                          	|
+| /home [Home] [Player]                         | facility.command.home.other                                           |
 | /homelist                               	| facility.command.homelist                                      	|
 | /jump                                   	| facility.command.jump                                          	|
 | /kick (Player) [Reason]                 	| facility.command.kick                                         	|
